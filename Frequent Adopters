@@ -1,0 +1,12 @@
+/* Who has adopted the most animals over the past (5 years) amount of time. Keep in mind animals such as fish may skew results. */
+SELECT 
+owner_id,
+count(DISTINCT animal_ID) as Animals
+FROM
+	sysadm.kennel
+WHERE
+	outcome_date >= DATEADD(year, -5, GETDATE())
+GROUP BY 
+    owner_id
+ORDER BY 
+    Animals DESC
