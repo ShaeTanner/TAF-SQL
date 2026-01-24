@@ -1,4 +1,4 @@
-/* This is for generally determining the adoptions stats, and includes prices paid. */
+/* This is for generally determining the adoptions stats since 2020, and includes prices paid. */
 
 SELECT
     k.animal_id,
